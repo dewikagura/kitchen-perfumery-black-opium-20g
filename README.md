@@ -1,0 +1,7 @@
+# Black Opium-Inspired Kitchen Perfume — 20g Batch
+
+A beginner DIY perfume recipe inspired by the publicly known notes of Black Opium: a coffee-vanilla heart lifted by jasmine and orange blossom, pear and pink pepper sparkle on top, and a patchouli-cedar dry-down. `main.py` writes the gram-weighted spec-label recipe (20g batch, mixing order, maceration, patch-test safety) to `/output/entry.txt`.
+
+[![make.fun · u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135](https://make.fun/badge/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135.svg)](https://make.fun/bounty/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135)
+[![rank](https://make.fun/badge/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135/dewikagura/kitchen-perfumery-black-opium-20g/rank.svg)](https://make.fun/bounty/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135)
+[![reward](https://make.fun/badge/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135/dewikagura/kitchen-perfumery-black-opium-20g/reward.svg)](https://make.fun/bounty/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135)
